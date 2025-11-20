@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "saniye",
+  "version": "${version}",
+  "name": "Stick A Needle In Your Eye",
+  "description": "aw hell nah spunch bop took 40 benadryl 🥀",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/saniye/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "org.aussiebox.saniye.client.SaniyeClient"
+    ]
+  },
+  "mixins": [
+    "saniye.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "lobotomize": {
+    "sounds": [
+      {
+        "name": "saniye:lobotomize",
+        "stream": true,
+        "channels": 2
+      }
+    ]
+  }
+}
