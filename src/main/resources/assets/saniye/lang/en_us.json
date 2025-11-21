@@ -1,0 +1,24 @@
+{
+  "saniye.config.tab.general": "General",
+  "saniye.config.tab.general.tooltip": "General Settings.",
+
+  "saniye.config.general.group.ticking": "Ticking",
+  "saniye.config.general.group.ticking.description": "Ticking-related Settings.",
+  "saniye.config.general.group.damage": "Damage",
+  "saniye.config.general.group.damage.description": "Damage-related Settings.",
+
+  "saniye.config.general.mod_enabled": "Mod Enabled",
+  "saniye.config.general.mod_enabled.description": "Enable or disable the modification.\n\nWhen disabled, SANIYE will not affect your instance.",
+  "saniye.config.general.ticking.on_tick_enabled": "Flashbang On Tick",
+  "saniye.config.general.ticking.on_tick_enabled.description": "Enable or disable the chance to flashbang each client tick.",
+  "saniye.config.general.damage.on_damage_enabled": "Flashbang On Damage",
+  "saniye.config.general.damage.on_damage_enabled.description": "Enable or disable the chance to flashbang upon taking damage.",
+
+  "saniye.config.general.ticking.chance_per_tick": "Chance Per Tick",
+  "saniye.config.general.ticking.chance_per_tick.description": "The chance, per client tick, of a flashbang happening.",
+  "saniye.config.general.damage.chance_on_damage": "Chance On Damage",
+  "saniye.config.general.damage.chance_on_damage.description": "The chance, upon taking damage, of a flashbang happening.",
+
+  "saniye.config.general.image_pool": "Image Pool",
+  "saniye.config.general.image_pool.description": "A list of textures used for the flashbang images.\n\nAdding your own textures is possible with resource packs."
+}
